@@ -1,0 +1,13 @@
+# Node / frontend artifacts
+frontend/node_modules/
+frontend/dist/
+
+# OS-specific clutter
+.DS_Store
+
+# Build outputs
+backend/server
+
+# Environment files
+.env
+frontend/.env
